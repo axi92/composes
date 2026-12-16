@@ -16,6 +16,14 @@ Lightweight Nextcloud (`35.0.4-apache`) + PostgreSQL (`17-alpine`) deployment ma
 
 ## Setup
 
+0. **Data mount present:**
+
+Fstab mount with correct user permissions for container:
+
+```
+//192.168.0.234/nextcloud /home/axi92/composes/nextcloud/data_mount cifs vers=3.1.1,credentials=/home/axi92/.smbcred_nextcloud,uid=33,forceuid,gid=33,forcegid,file_mode=0660,dir_mode=0770 0 0
+```
+
 1. **Create `.env` from `.env.example`:**
    ```bash
    cp .env.example .env

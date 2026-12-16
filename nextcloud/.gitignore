@@ -1,0 +1,5 @@
+.env
+postgres/
+data_mount/
+nextcloud/
+*.sql
